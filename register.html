@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/burger.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="icon" type="image/png" href="img/fav.png">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html"><img src="logo.png" alt=""></a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="index.html">Forside</a></li>
+        <li><a class="menuItem" href="instruction.html">Guide</a></li>
+        <li><a class="menuItem" href="register.html">Registrer</a></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="grid_1-1-1">
+    <section class="form">
+      <!-- <h1>Registrering</h1> -->
+      <section id="form-section">
+        <article id="form-info">
+          <h1>Evakueringsliste</h1>
+        </article>
+        <form id="webform"></form>
+      </section>
+      <section>
+
+        <div class="form-container">
+          <label for="name">Navn:</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+
+        <div class="form-container">
+          <label for="lastname">Efternavn:</label>
+          <input type="text" id="lastname" name="lastname" required>
+        </div>
+        <div class="form-container">
+          <label for="adress">Adresse</label>
+          <input type="text" id="adress" name="adress" required>
+        </div>
+        <div class="form-container">
+          <label for="number">Telefon nummer</label>
+          <input type="text" id="number" name="number" required>
+        </div>
+        <div class="form-container">
+          <label>Antal personer:</label>
+          <input type="number" id="personer" name="personer">
+        </div>
+        <div class="form-outercontainer">
+          <div class="form-container">
+            <label>Er der børn eller ældre?</label>
+            <select id="prioritet">
+              <option>Vælg</option>
+              <option>Ja</option>
+              <option>Nej</option>
+            </select>
+          </div>
+
+          <div class="form-container">
+            <label>Har i mad og drikke?</label>
+            <select id="mad">
+              <option>Vælg</option>
+              <option>Ja</option>
+              <option>Nej</option>
+            </select>
+          </div>
+          <div class="form-container">
+            <label>Nogen sårede?</label>
+            <select id="såret">
+              <option>Vælg</option>
+              <option>Ja</option>
+              <option>Nej</option>
+            </select>
+          </div>
+          <div class="form-container">
+            <label>Har i varme?</label>
+            <select id="varm">
+              <option>Vælg</option>
+              <option>Ja</option>
+              <option>Nej</option>
+            </select>
+          </div>
+          <button id="submit-btn" type="submit">Registrer</button>
+          </form>
+      </section>
+    </section>
+
+    <section id="form-summary">
+      <h1>Opsumering</h1>
+      <article>
+        <div>
+          <h3>Navn:</h3>
+          <p id="summary-name"></p>
+        </div>
+        <div>
+          <h3>Efternavn:</h3>
+          <p id="summary-lastname"></p>
+        </div>
+        <div>
+          <h3>Adresse:</h3>
+          <p id="summary-adress"></p>
+        </div>
+        <div>
+          <h3>Telefon nummer:</h3>
+          <p id="summary-number"></p>
+        </div>
+        <div>
+          <h3>Antal personer</h3>
+          <p id="summary-personer"></p>
+        </div>
+        <div>
+          <h3>Er der børn og ældre?</h3>
+          <p id="summary-prioritet"></p>
+        </div>
+        <div>
+          <h3>Har i mad og drikke?</h3>
+          <p id="summary-mad"></p>
+        </div>
+        <div>
+          <h3>Er der nogen såret?</h3>
+          <p id="summary-såret"></p>
+        </div>
+        <div>
+          <h3>Har i varme?</h3>
+          <p id="summary-varm"></p>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <div class="info">
+        <h1>Evakuering & Registrering</h1>
+        <p>Danmark er ramt af ekstreme kuldeforhold, og myndighederne arbejder på at sikre alle borgere. For at vi
+          hurtigt
+          kan hjælpe dig og din husstand, beder vi dig udfylde denne evakueringsformular.
+          Oplysningerne bruges til at:</p>
+        <li>Lokalisere dig og din husstand</li>
+        <li>Vurdere jeres behov for hjælp som mad, varme og lægehjælp</li>
+        <li>Prioritere rednings- og evakueringsindsatser</li>
+      </div>
+      <div class="info">
+        <h1>Vigtigt</h1>
+        <li>Udfyld formularen så præcist som muligt</li>
+        <li>Angiv korrekt adresse og telefonnummer</li>
+        <li>Marker hvis der er børn, ældre eller sårede i gruppen</li>
+        <p>Hvis du er i akut fare, skal du kontakte beredskabet direkte.
+          Vi arbejder på at nå alle så hurtigt som muligt. Hold dig indendørs, spar på varmen, og følg officielle
+          anvisninger.</p>
+      </div>
+      <div class="info">
+        <h1>Vigtig information</h1>
+        <li>Ældre, børn og syge er i særlig risiko</li>
+        <li>Strømsvigt kan forekomme</li>
+        <li>Undgå unødig transport udendørs</li>
+        <li>Din rapport hjælper redningsmandskab med at reagere hurtigere.</li>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <nav>
+      <!-- <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul> -->
+      <ul>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+        <li><a href="#">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/form.js"></script>
+</body>
+
+</html>
